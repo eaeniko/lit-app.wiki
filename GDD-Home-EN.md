@@ -12,3 +12,4 @@ Welcome! This GDD outlines the vision, mechanics, and business model for MyLIT.
 * [6. Mini-Games & Systems](6-Mini-Games-EN)
 * [7. Open Source Strategy](7-Open-Source-EN)
 * [8. Branding & Name](8-Branding-EN)
+* [9. (Reserved for Future Systems)](.)
