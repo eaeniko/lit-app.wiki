@@ -1,6 +1,6 @@
 LIT GDD - English (Home)
 
-Welcome! This GDD (Game Design & Product Document) details the vision, mechanics, and business model for MyLIT.
+Welcome! This GDD (Game Design & Product Document) details the vision, mechanics, and business model for LIT.
 
 Table of Contents
 
