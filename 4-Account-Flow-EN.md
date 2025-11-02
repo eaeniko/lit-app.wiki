@@ -1,19 +1,42 @@
-# 4. Account Flow (The "Bridge")
+# 4. Account Flow (The "Bridge" & "The Hard Line")
 
-The interaction between profiles is the key to the Superapp:
+This section defines the user's profile journey and the security rules governing them.
 
-1.  **Offline Profile (Free):** The user starts with a local `Hive` save. They can have multiple local profiles.
-2.  **The B2C Upgrade:** A `Free` user decides to pay for the `Social Plan`.
-    * **Whitelist (Founders):** If they are a Founder (Kickstarter, Family), the app allows a **one-time migration** of their local `Hive` save to the new Online Profile (verified by email).
-    * **Standard User:** The app creates a **fresh, Level 1 Online Profile**. The old Offline Profile remains separate in the Profile Selector.
-3.  **The B2B Upgrade:**
-    * A `Free (Offline)` user is invited to a `Team Pro`.
-    * To accept, they are **forced to create a free Online Account** (for security and anti-cheat).
-    * The app migrates their save (if on the Whitelist) or creates a Level 1 Online Profile.
-    * The company pays for their "Team Profile" access (the Trello-like part).
-    * The `Social Plan` features (Friends, Marketplace, Steam Sync) remain **locked (🔒)**, creating a perfect upsell from B2B to B2C.
-4.  **Cancellation (Churn):**
-    * If a user stops paying for the `Social Plan`, their **Online Profile is NOT deleted**.
-    * In the "Profile Selector," their `Online Profile` appears with a **lock icon (🔒)**.
-    * Clicking it shows a "frozen" snapshot of their profile with a message: "Your subscription has expired. Re-activate to continue from where you left off."
-    * The user can, in the meantime, continue to use their `Offline Profiles` normally.
+## 4.1. The "Parallel Profiles" Model
+The app will feature a "Profile Selector" screen. A user can have:
+* **Multiple Offline Profiles** (Free, 100% local, non-trusted).
+* **One Online Profile** (Paid, 100% server-side, the "source of truth").
+
+## 4.2. The Upgrade Path (B2C)
+1.  **New User:** Starts with a fresh Offline Profile (Local).
+2.  **User Pays:** The user subscribes to the "Social Plan."
+3.  **Action:** The app **creates a new, fresh, Level 1 Online Profile** on our server.
+4.  **The "Hard Line":** The user's Offline Profile is **NOT** migrated, synced, or imported. This is a critical anti-cheat boundary. We **never** trust data from the client's local save.
+5.  **Result:** The user now has two separate profiles in their selector:
+    * `Profile A (Local)` - (e.g., Level 50, but insecure)
+    * `Profile B (Online)` - (e.g., Level 1, but secure, synced, and social)
+6.  **User Communication:** The app must be *extremely* clear about this *before* the user pays. (See `9-User-Communication-EN`).
+
+## 4.3. The "Team" Path (B2B)
+1.  **Invite:** A user is invited to a "Team Pro" via email.
+2.  **Action:** To accept, the user is prompted to create an Online Account.
+3.  **Result:** A new, fresh, Level 1 Online Profile is created. The company's "Team" status is applied to this account.
+4.  **Upsell:** The user gets all B2B features, but B2C social features (Friends, Marketplace) remain locked, creating an upsell path.
+
+## 4.4. The Downgrade Path (Churn)
+This is the only flow where data crosses the "Line," and it only flows **one way: from Online (trusted) to Local (untrusted).**
+
+* **Scenario 1: Subscription Ends**
+    1.  The user stops paying.
+    2.  The `CloudDataService` switches to "Read-Only" mode.
+    3.  The Online Profile is "Frozen" (🔒) in the selector.
+    4.  The user is shown a clear message (See `9-User-Communication-EN`).
+    5.  The user can still create/use other Offline Profiles.
+
+* **Scenario 2: "Emergency Export" (The Exit Ramp)**
+    1.  A "Frozen" (or active) Online user wants to leave the service but keep their progress.
+    2.  In the Online Profile settings, there is an **"Export to Offline Profile"** button.
+    3.  **Action:** The app makes a final API call (`GET /api/export-data`).
+    4.  The **Server** (trusted) generates a full JSON backup of the user's profile and sends it to the client.
+    5.  The **Client** (open-source) saves this data as a *new* Offline Profile.
+    6.  **Result:** The user now has `Profile C (Offline, Ex-Online)` with all their hard-earned progress, which they can continue to use locally for free. This is the ultimate "safety net" and builds immense trust.
