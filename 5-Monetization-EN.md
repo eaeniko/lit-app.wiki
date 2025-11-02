@@ -2,22 +2,36 @@
 
 Our monetization is 100% ethical, built on trust.
 
-* **Never Sell Power:** No item that affects gameplay, productivity, XP gain rate, or mini-game strength will ever be sold for real money. Power is earned **only by completing tasks.**
-* **Sell Service:** Our primary revenue is the **subscription** (`Social` & `Premium` Plans), which sells access to our back-end (sync, community, online features).
-* **Sell Style (Cosmetics):** Our secondary revenue comes from selling purely cosmetic items.
+**Never Sell Power:** No item that affects gameplay, productivity, XP gain rate, or mini-game strength will ever be sold for real money. Power is earned only by completing tasks.
 
-## In-Game Currencies
-* **"Task Tokens" (Free):** Earned by completing tasks. Buys "Standard" and "Rare" cosmetics from the shop.
-* **"Gems" (Paid):** Bought with $ or earned in the `Premium Plan`. Buys "Epic" and "Legendary" cosmetics, Gachas, and the Battle Pass.
+## 1. Sell Service (Subscription)
+Our primary revenue is the subscription (Social & Premium Plans), which sells access to our back-end. This includes:
+* Cloud Backup & Sync
+* Community Features (Friends, GvG, Marketplace)
+* **AI-Powered Features** (e.g., AI Attribute Linking)
+* Cross-platform access (Steam, Web)
 
-## Monetization Systems (Online)
+## 2. Sell Style (Cosmetics)
+Our secondary revenue comes from selling purely cosmetic items.
+
+### In-Game Currencies
+* **"Task Tokens" (Free):** Earned by completing tasks. Buys "Standard" and "Rare" cosmetics.
+* **"Gems" (Paid):** Bought with $ or earned in the Premium Plan. Buys "Epic" and "Legendary" cosmetics, Gachas, and the Battle Pass.
+
+### Monetization Systems (Online)
 * **Cosmetic Shop:** Direct sale of skins.
-* **Seasonal Gacha (Cosmetic):** Loot boxes that drop **cosmetics only**.
+* **Seasonal Gacha (Cosmetic):** Loot boxes that drop cosmetics only.
 * **Seasonal Battle Pass:**
     * **Free Track (for Online Plans):** Basic rewards for gaining XP.
     * **Premium Track (bought with Gems):** Exclusive and legendary rewards.
-* **Marketplace (PoE-style):** A P2P auction house where players can trade their cosmetics for "Task Tokens", creating a living economy.
+* **Marketplace (PoE-style):** A P2P auction house where players can trade their cosmetics for "Task Tokens".
 * **Deep UI Customization (The "Steam Profile" Model):**
-    * **Philosophy:** The base app UI is unified, but `Online` users can customize their entire experience.
+    * **Philosophy:** The base app UI is unified, but Online users can customize their entire experience.
     * **What can be changed:** Fonts, UI Themes, Avatar Frames, Profile Backgrounds, Task Borders.
-    * **How to get:** These UI items are the **primary rewards** from the Battle Pass, Gacha, Seasonal Events, and the Community Workshop. This creates a huge incentive for users to engage with the cosmetic economy.
+    * **How to get:** These UI items are the primary rewards from the Battle Pass, Gacha, Seasonal Events, and the Community Workshop.
+
+## 3. Sell Support & Partnerships (Long-Term)
+
+* **Creator Program (Genshin-style):** A partnership program for content creators. Partners get a "Verified Icon," early access to new seasons, Gems, and unique cosmetic codes to share with their audience.
+* **Brand Partnerships (Fortnite-style):** Very long-term goal. Running a "Seasonal Theme" in partnership with a major brand (e.g., a "Marvel Season" or "Star Wars Season") with themed cosmetics.
+* **Physical Goods (Merch):** Selling physical items like T-shirts, enamel pins, and art books based on the game's original art. This will be explored as a **Kickstarter Stretch Goal**.
