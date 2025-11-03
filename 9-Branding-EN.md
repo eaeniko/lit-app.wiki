@@ -1,4 +1,4 @@
-# 8. Branding & Name
+# 9. Branding & Name
 
 This is our brand identity:
 
