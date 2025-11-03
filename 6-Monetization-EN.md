@@ -1,4 +1,4 @@
-# 5. Monetization & Ethics
+# 6. Monetization & Ethics
 
 Our monetization is 100% ethical, built on trust.
 
