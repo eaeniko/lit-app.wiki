@@ -1,4 +1,4 @@
-# 10. Kickstarter Pitch & Strategy
+# 11. Kickstarter Pitch & Strategy
 
 This document summarizes the core marketing pitch for the Kickstarter campaign.
 
