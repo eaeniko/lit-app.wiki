@@ -1,4 +1,4 @@
-# 9. User Communication Strategy (Crucial)
+# 10. User Communication Strategy (Crucial)
 
 This document defines the key "pop-ups" and messages we must show to the user to be transparent about our "Hard Line" architecture and data policies.
 
