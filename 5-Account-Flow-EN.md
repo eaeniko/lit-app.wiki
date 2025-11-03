@@ -1,13 +1,13 @@
-# 4. Account Flow (The "Bridge" & "The Hard Line")
+# 5. Account Flow (The "Bridge" & "The Hard Line")
 
 This section defines the user's profile journey and the security rules governing them.
 
-## 4.1. The "Parallel Profiles" Model
+## 5.1. The "Parallel Profiles" Model
 The app will feature a "Profile Selector" screen. A user can have:
 * **Multiple Offline Profiles** (Free, 100% local, non-trusted).
 * **One Online Profile** (Paid, 100% server-side, the "source of truth").
 
-## 4.2. The Upgrade Path (B2C)
+## 5.2. The Upgrade Path (B2C)
 1.  **New User:** Starts with a fresh Offline Profile (Local).
 2.  **User Pays:** The user subscribes to the "Social Plan."
 3.  **Action:** The app **creates a new, fresh, Level 1 Online Profile** on our server.
@@ -17,13 +17,13 @@ The app will feature a "Profile Selector" screen. A user can have:
     * `Profile B (Online)` - (e.g., Level 1, but secure, synced, and social)
 6.  **User Communication:** The app must be *extremely* clear about this *before* the user pays. (See `9-User-Communication-EN`).
 
-## 4.3. The "Team" Path (B2B)
+## 5.3. The "Team" Path (B2B)
 1.  **Invite:** A user is invited to a "Team Pro" via email.
 2.  **Action:** To accept, the user is prompted to create an Online Account.
 3.  **Result:** A new, fresh, Level 1 Online Profile is created. The company's "Team" status is applied to this account.
 4.  **Upsell:** The user gets all B2B features, but B2C social features (Friends, Marketplace) remain locked, creating an upsell path.
 
-## 4.4. The Downgrade Path (Churn)
+## 5.4. The Downgrade Path (Churn)
 This is the only flow where data crosses the "Line," and it only flows **one way: from Online (trusted) to Local (untrusted).**
 
 * **Scenario 1: Subscription Ends**
