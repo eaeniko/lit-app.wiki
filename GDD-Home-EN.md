@@ -8,7 +8,7 @@ Table of Contents
 
 [2. B2C (Personal) Model](https://github.com/eaeniko/lit-app/wiki//2-B2C-Model-EN)
 
-[3. B2B (Team) Model](https://github.com/eaeniko/lit-app/wiki/3-PIM-Features-EN)
+[3. PIM Features](https://github.com/eaeniko/lit-app/wiki/3-PIM-Features-EN)
 
 [4. B2B (Team) Model](https://github.com/eaeniko/lit-app/wiki/4-B2B-Model-EN)
 
