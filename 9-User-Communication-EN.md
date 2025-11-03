@@ -1,6 +1,20 @@
 # 9. User Communication Strategy (Crucial)
 
-This document defines the key "pop-ups" and messages we must show to the user to be transparent about our "Hard Line" architecture.
+This document defines the key "pop-ups" and messages we must show to the user to be transparent about our "Hard Line" architecture and data policies.
+
+---
+
+### **Message 0: The Privacy & Onboarding Consent (NEW)**
+* **Context:** The user is doing the (optional) Onboarding *OR* creating an Online Profile for the first time.
+* **Title:** `Your Data, Your Control`
+* **Body:** "Welcome to LIT! To create personalized challenges and improve your experience, our AI can learn from your goals and task history.
+* **Our Privacy Promise:**
+    * 1. Your personal account info (email, name) is **always private** and locked away.
+    * 2. Your task data (e.g., "Run 5km") is **anonymized** and only used to power *your* personal AI and improve the system for everyone.
+    * 3. You can opt-out of this personalization at any time in your settings."
+* **Consent Checkbox (Required for AI Features):**
+    * `[ ]` **I agree** to let LIT (Online) securely analyze my anonymized task data to provide me with personalized AI challenges and difficulty bonuses.
+* **Buttons:** `[Continue]` `[Ask Me Later]`
 
 ---
 
