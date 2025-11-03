@@ -7,16 +7,20 @@ Our monetization is 100% ethical, built on trust.
 ## 1. Sell Service (Subscription)
 Our primary revenue is the subscription (Social & Premium Plans), which sells access to our back-end. This includes:
 * Cloud Backup & Sync
-* Community Features (Friends, GvG, Marketplace)
-* **AI-Powered Features** (e.g., AI Attribute Linking)
+* Community Features (Friends, GvG, Marketplaces)
+* **AI-Powered Features** (e.g., AI Attribute Linking, **AI Difficulty Bonus**, **AI Comeback Quests**)
 * Cross-platform access (Steam, Web)
 
 ## 2. Sell Style (Cosmetics)
 Our secondary revenue comes from selling purely cosmetic items.
 
 ### In-Game Currencies
-* **"Task Tokens" (Free):** Earned by completing tasks. Buys "Standard" and "Rare" cosmetics.
-* **"Gems" (Paid):** Bought with $ or earned in the Premium Plan. Buys "Epic" and "Legendary" cosmetics, Gachas, and the Battle Pass.
+* **"Task Tokens" (Free):**
+    * **Earned By:** Completing tasks, Guild Missions.
+    * **Used For:** Buying "Standard/Rare" cosmetics from the shop, and **buying "Task Templates" from other users** on the Template Marketplace.
+* **"Gems" (Paid):**
+    * **Earned By:** Bought with $ or earned in the Premium Plan.
+    * **Used For:** Buying "Epic/Legendary" cosmetics, Gachas, and the Battle Pass.
 
 ### Monetization Systems (Online)
 * **Cosmetic Shop:** Direct sale of skins.
@@ -24,7 +28,9 @@ Our secondary revenue comes from selling purely cosmetic items.
 * **Seasonal Battle Pass:**
     * **Free Track (for Online Plans):** Basic rewards for gaining XP.
     * **Premium Track (bought with Gems):** Exclusive and legendary rewards.
-* **Marketplace (PoE-style):** A P2P auction house where players can trade their cosmetics for "Task Tokens".
+* **Marketplaces (P2P):** We will host two separate peer-to-peer marketplaces:
+    * **Cosmetic Marketplace:** Where users trade rare cosmetics.
+    * **Template Marketplace:** Where users trade **Task Templates** for **Task Tokens**. This creates a "Creator Economy" for organized users, allowing them to earn (free) currency by helping disorganized users.
 * **Deep UI Customization (The "Steam Profile" Model):**
     * **Philosophy:** The base app UI is unified, but Online users can customize their entire experience.
     * **What can be changed:** Fonts, UI Themes, Avatar Frames, Profile Backgrounds, Task Borders.
