@@ -1,4 +1,4 @@
-# 6. Mini-Game Strategy & Art Style
+# 7. Mini-Game Strategy & Art Style
 
 Our "game" is not one monolithic entity, but an "arcade" of mini-games.
 
